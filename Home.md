@@ -9,3 +9,11 @@ KLE Technological University (KLE Tech) has its roots in one of the premier engi
 
 
 https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FD_x6r8lFoCE%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DD_x6r8lFoCE&docid=0KIl10ePYOLTGM&tbnid=jTAnhmrP_DQ9TM%3A&vet=10ahUKEwjqiPOLla7nAhXsxzgGHQIID44QMwhPKAAwAA..i&w=1280&h=720&bih=754&biw=1536&q=carrom%20robot%20construction%20with%20its%20parts%20and%20board&ved=0ahUKEwjqiPOLla7nAhXsxzgGHQIID44QMwhPKAAwAA&iact=mrc&uact=8
+
+
+
+
+
+
+
+https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FD_x6r8lFoCE%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DD_x6r8lFoCE&docid=0KIl10ePYOLTGM&tbnid=jTAnhmrP_DQ9TM%3A&vet=10ahUKEwjqiPOLla7nAhXsxzgGHQIID44QMwhPKAAwAA..i&w=1280&h=720&bih=754&biw=1536&q=carrom%20robot%20construction%20with%20its%20parts%20and%20board&ved=0ahUKEwjqiPOLla7nAhXsxzgGHQIID44QMwhPKAAwAA&iact=mrc&uact=8
